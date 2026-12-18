@@ -38,9 +38,4 @@ print(2 + 3 * 4)
 print( (2 + 3) * 4)
 #24
 
-                        print("want to play again?(yes/no)")
-                        answer = input()
-                        if answer=="yes": 
-                            print("okay")
-                        else: 
-                            break
+
